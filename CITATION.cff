@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Airport data: IATA codes, coordinates and flights"
+authors:
+  - name: WhatFliesWhere
+    website: "https://whatflieswhere.com"
+version: "2026.11"
+doi: 10.5281/zenodo.24569009
+date-released: 2026-11-26
+license: CC-BY-4.0
+url: "https://whatflieswhere.com/data"
+repository: "https://github.com/whatflieswhere/airport-data"
